@@ -1,0 +1,128 @@
+body {
+  background-color: #121212;
+  color: #eee;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #00bcd4;
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-container input,
+.login-container select {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  width: 60%;
+}
+
+.login-container button {
+  background-color: #00bcd4;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.chat-box {
+  display: flex;
+  gap: 20px;
+}
+
+.usuarios {
+  width: 30%;
+  background-color: #181818;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.usuarios ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.usuarios li {
+  background-color: #282828;
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.mensagens {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #181818;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.mensagens-box {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.minha-msg {
+  text-align: right;
+  color: #00e676;
+}
+
+.outra-msg {
+  text-align: left;
+  color: #eee;
+}
+
+.enviar {
+  display: flex;
+  gap: 10px;
+}
+
+.enviar input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.enviar button {
+  background-color: #00bcd4;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
